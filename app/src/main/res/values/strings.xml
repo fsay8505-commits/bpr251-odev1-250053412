@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kitaplığım</string>
+    <string name="kimlik_satiri">BPR251 Ödev 1 | Furkan Say | 250053412</string>
+
+    <string name="filtre_tumu">Tümü</string>
+    <string name="tur_roman">Roman</string>
+    <string name="tur_bilim">Bilim</string>
+    <string name="tur_tarih">Tarih</string>
+
+    <string name="ozet_metni">%1$d kitap · %2$d okundu · %3$d sayfa okundu</string>
+    <string name="bos_liste_mesaji">Bu seçimde kitap yok.</string>
+    <string name="btn_kitap_ekle">Kitap Ekle</string>
+
+    <string name="durum_baslanmadi">Henüz başlanmadı</string>
+    <string name="sayfa_durumu">%1$d / %2$d sayfa (%%%3$d)</string>
+    <string name="durum_okundu">✓ Okundu</string>
+    <string name="yildiz">★</string>
+
+    <string name="detay_baslik">Kitap Detayı</string>
+    <string name="kitap_bulunamadi">Kitap bulunamadı.</string>
+    <string name="etiket_yazar">Yazar: %1$s</string>
+    <string name="etiket_tur">Tür: %1$s</string>
+    <string name="etiket_sayfa_bilgisi">Sayfa: %1$d / %2$d (%%%3$d)</string>
+    <string name="ipucu_okunan_sayfa">Okunan sayfa sayısı</string>
+    <string name="btn_guncelle">Güncelle</string>
+    <string name="hata_gecersiz_sayfa">0 ile %1$d arasında geçerli bir sayı girin.</string>
+
+    <string name="mesaj_yuzde_0">Başlamaya ne dersin?</string>
+    <string name="mesaj_yuzde_1_49">Güzel gidiyor</string>
+    <string name="mesaj_yuzde_50_99">Yarıyı geçtin</string>
+    <string name="mesaj_yuzde_100">Tebrikler, bitirdin!</string>
+
+    <string name="etiket_puan">Puan (Sadece biten kitaplar):</string>
+    <string name="puan_1">1</string>
+    <string name="puan_2">2</string>
+    <string name="puan_3">3</string>
+    <string name="puan_4">4</string>
+    <string name="puan_5">5</string>
+
+    <string name="btn_paylas">Paylaş</string>
+    <string name="btn_internette_ara">İnternette Ara</string>
+    <string name="btn_kitabi_sil">Kitabı Sil</string>
+    <string name="paylas_metni">%1$s - %2$s kitabını okuyorum!</string>
+    <string name="paylas_secici">Kitabı Paylaş</string>
+    <string name="hata_uygulama_yok">Bu işlem için uygun bir uygulama bulunamadı.</string>
+
+    <string name="ekle_baslik">Yeni Kitap Ekle</string>
+    <string name="ipucu_kitap_adi">Kitap adı</string>
+    <string name="ipucu_yazar_adi">Yazar adı</string>
+    <string name="ipucu_toplam_sayfa">Toplam sayfa sayısı</string>
+    <string name="etiket_tur_secin">Tür seçin:</string>
+    <string name="btn_kaydet">Kaydet</string>
+    <string name="hata_bos_alan">Bu alan boş bırakılamaz.</string>
+    <string name="hata_sayfa_araligi">1 ile 5000 arasında bir tam sayı girin.</string>
+</resources>

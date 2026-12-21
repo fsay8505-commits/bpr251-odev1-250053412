@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="ana_renk">#FF212121</color>
+    <color name="vurgu_renk">#FF1976D2</color>
+    <color name="arka_plan">#FFF2F2F2</color>
+    <color name="kart_normal">#FFFFFFFF</color>
+    <color name="durum_baslanmadi">#FF757575</color>
+    <color name="durum_yarim">#FFE65100</color>
+    <color name="durum_bitti">#FFE8F5E9</color>
+    <color name="durum_bitti_yazi">#FF2E7D32</color>
+    <color name="sil_buton">#FFD32F2F</color>
+</resources>
